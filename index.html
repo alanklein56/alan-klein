@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GolfãoFC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+  <h1>GOLFÃO FC</h1>
+  <nav>
+    <button onclick="showTab('home')">Home</button>
+    <button onclick="showTab('news')">Notícias</button>
+    <button onclick="showTab('standings')">Classificação</button>
+    <button onclick="showTab('results')">Resultados</button>
+  </nav>
+</header>
+
+<div class="ticker"><span id="ticker"></span></div>
+
+<section id="home" class="tab">
+  <div class="hero">
+    <h2>Portal de Notícias de Futebol</h2>
+    <p>Cobertura 24h dos maiores campeonatos do mundo.</p>
+  </div>
+  <div class="layout">
+    <div id="news"></div>
+    <aside>
+      <div id="standings-home"></div>
+      <div id="results-home"></div>
+    </aside>
+  </div>
+</section>
+
+<section id="news-tab" class="tab hidden"><div id="all-news"></div></section>
+<section id="standings-tab" class="tab hidden"><div id="standings-full"></div></section>
+<section id="results-tab" class="tab hidden"><div id="results-full"></div></section>
+
+<footer>© 2026 GolfãoFC</footer>
+<script src="script.js"></script>
+</body>
+</html>
